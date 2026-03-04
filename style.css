@@ -1,0 +1,140 @@
+:root {
+  /* Colors */
+  --Green: hsl(75, 94%, 57%);
+  --White: hsl(0, 0%, 100%);
+  --Grey-700: hsl(0, 0%, 20%);
+  --Grey-800: hsl(0, 0%, 12%);
+  --Grey-900: hsl(0, 0%, 8%);
+  /* space */
+  --space-40: 40px;
+  --space-24: 24px;
+  --space-16: 16px;
+  --space-12: 12px;
+  --space-8: 8px;
+  --space-4: 4px;
+}
+
+*,
+*::after,
+*::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--Grey-900);
+  padding: 0 24px;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  align-items: center;
+
+  font-family: "Inter", sans-serif;
+}
+
+.card {
+  width: 327px;
+  background-color: var(--Grey-800);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 24px;
+  border-radius: 12px;
+}
+
+.profile-pic {
+  width: 88px;
+  height: 88px;
+  border-radius: 999px;
+
+  align-self: center;
+}
+
+.name-location {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: center;
+}
+
+.title {
+  color: var(--White);
+  font-size: 24px;
+  line-height: 150%;
+  letter-spacing: 0;
+  font-weight: 600;
+}
+
+.desc {
+  color: var(--Green);
+  font-size: 14px;
+  line-height: 150%;
+  letter-spacing: 0;
+  font-weight: 700;
+}
+
+.bio {
+  text-align: center;
+  color: var(--White);
+  font-size: 14px;
+  line-height: 150%;
+  letter-spacing: 0;
+  font-weight: 400;
+}
+
+.lists {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.list-item {
+  padding: 12px;
+  background-color: var(--Grey-700);
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+}
+
+.links {
+  color: var(--White);
+  font-size: 14px;
+  line-height: 150%;
+  letter-spacing: 0;
+  font-weight: 700;
+
+  text-decoration: none;
+}
+
+/* hover */
+
+.list-item:hover {
+  background-color: var(--Green);
+  cursor: pointer;
+  color: var(--Grey-700);
+  transition: all 0.1s ease;
+}
+
+.links:hover {
+  color: var(--Grey-700);
+}
+
+/* media */
+
+@media (min-width: 768px) {
+  body {
+    padding: 40px;
+  }
+
+  .card {
+    width: 384px;
+    padding: 40px;
+  }
+}
+
+@media (min-width: 1024px) {
+  body {
+    padding: 0;
+  }
+}
